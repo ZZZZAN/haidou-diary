@@ -3,7 +3,8 @@
 在 Windows 上把国服《英雄联盟》海克斯大乱斗战绩整理成一本可以翻页的日记。一个人看本命和五杀，和朋友一起看两人到五人同队时的表现。
 
 > 项目作者：Bilibili @时雨遥香  
-> 本仓库由 [ZZZZAN](https://github.com/ZZZZAN) 经作者授权代为上传和维护。
+> 本仓库由 [ZZZZAN](https://github.com/ZZZZAN) 经作者授权代为上传和维护。  
+> Windows 便携版和示例报告可在 [Releases](https://github.com/ZZZZAN/haidou-diary/releases) 下载。
 
 **Windows 10 / 11 x64** · **中文界面** · **本机保存** · **HTML、PDF、PNG**
 
