@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="snow"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>海斗手记 · 专属报告</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+button,select{font:inherit;cursor:pointer;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:7px 13px;font-size:14px}
+button:hover,select:hover{border-color:var(--a)}
+button[aria-pressed=true],.primary{color:var(--bg);background:var(--a);font-weight:bold;border-color:var(--a)}
+nav{position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}
+.wrap,main,footer{max-width:874px;margin:auto;padding:0 18px}
+.wrap,.flex,.pair,.row,.axis{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.wrap{height:68px}.logo{font-size:17px;font-weight:800;letter-spacing:2px}.logo span{font-size:23px;color:var(--a);vertical-align:-1px}
+#prog{display:block;position:absolute;bottom:-1px;height:2px;background:var(--a);width:0}
+.flex{flex-wrap:wrap;justify-content:flex-start;gap:7px}
+#demo{color:var(--gold);margin:16px 0 0;text-align:center;font-size:14px}
+section{background:var(--paper);padding:clamp(21px,5vw,49px);border:1px solid var(--line);border-radius:var(--r);margin:22px 0;overflow:hidden;position:relative}
+.cover{background:linear-gradient(120deg,var(--paper),var(--hero))}.intro{position:relative;z-index:1}
+.art{position:absolute;width:46%;max-width:388px;right:0;top:2%;color:var(--a)}
+small,.small,.axis,footer,p,.meta{color:var(--sub);font-size:14px}
+p{margin:10px 0}strong{color:var(--fg)}em{font-style:normal;color:var(--a)}.over{font:700 12px/1.5 Consolas,monospace;letter-spacing:2px;text-transform:uppercase;color:var(--a);margin-bottom:15px}
+h1,h2,h3{line-height:1.25;margin:0;font-weight:800;overflow-wrap:anywhere}
+h1{font-size:clamp(33px,6.7vw,66px);letter-spacing:-1px;margin:23px 0 16px}
+h2{font-size:clamp(25px,4.7vw,37px);margin-bottom:10px}
+h3{font-size:20px;margin:24px 0 12px}.name{font-size:18px;overflow-wrap:anywhere;max-width:58%}
+.badge{display:inline-block;color:var(--gold);border-bottom:1px solid var(--gold);font-size:15px;letter-spacing:2px;margin:5px 0 16px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px 12px;margin:24px 0 12px;border-top:1px solid var(--line);padding-top:22px;position:relative}
+.stats b,.big{display:block;font:700 clamp(22px,4vw,36px)/1.4 "Segoe UI",sans-serif;letter-spacing:-.6px;overflow-wrap:anywhere}
+.stats small{display:block;font-size:13px}
+.links{display:flex;flex-wrap:wrap;gap:8px 17px;margin-top:22px}
+a,summary{color:var(--a);cursor:pointer;text-decoration:none;font-size:14px}a:hover{text-decoration:underline}
+.row{padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}.row:last-child{border:none}
+.row .key{flex:1;min-width:0;overflow-wrap:anywhere}.key b{display:block}.num{color:var(--sub);font:14px Consolas,monospace;min-width:21px}
+.row strong{min-width:60px;text-align:right}.bar{height:6px;background:var(--line);width:29%;border-radius:4px;overflow:hidden}.bar i{display:block;background:linear-gradient(90deg,var(--b),var(--a));border-radius:4px;height:100%}
+details{padding:14px 0 0}summary{padding:5px 0}
+.chart{width:100%;display:block;margin:12px 0 4px;overflow:visible}
+.axis{font-size:12px}
+input[type=range]{width:100%;accent-color:var(--a);margin:13px 0 2px}
+.preview{border-left:3px solid var(--a);padding-left:13px;margin:18px 0 6px;overflow-wrap:anywhere}
+.hours{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin:24px 0 12px}
+.hours button{padding:6px 0;border-radius:6px;line-height:1.7;min-height:63px;font-size:13px}
+.hours b{display:block;font-size:12px}.hours button:disabled{opacity:.5;cursor:default}
+.hours .sel{border:2px solid var(--a);padding:5px 0}
+.chip{font-size:12px;margin-right:7px;color:var(--gold)}.loss{color:var(--red)}
+.scroll{max-height:440px;overflow:auto;padding-right:6px}
+footer{padding-bottom:50px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+@media(max-width:630px){.wrap,main,footer{padding-left:12px;padding-right:12px}.wrap{height:58px}.logo{font-size:14px;letter-spacing:0}.logo span{font-size:19px}button,select{font-size:13px;padding:6px 10px}section{margin:14px 0}.art{width:48%;right:-6%;top:8%}.cover h1{font-size:clamp(28px,7.7vw,42px)}.hours{grid-template-columns:repeat(6,1fr)}.row{font-size:14px;gap:7px}.row small{font-size:12px}.bar{width:18%}.stats b{font-size:clamp(20px,5.6vw,29px)}.stats small{font-size:12px}.stats{gap:16px 5px}.over{font-size:11px}.name{font-size:16px}.pair{flex-wrap:wrap}.num{min-width:16px}.links{gap:6px 14px}.scroll{max-height:370px}}
+@media print{nav,.links,button,select,input,#license{display:none!important}section{break-inside:avoid;margin:9px 0;padding:20px}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}.scroll{overflow:visible;max-height:none}.hours button{display:block!important}details:not([open]){display:none}.row{break-inside:avoid}}
+</style></head>
+<body>
+<nav><div class="wrap"><button id="backBook">‹ 回日记</button><button id="soundStats">音乐</button><button id="quickChapter">桥上相遇</button><button id="goShare">分享</button></div><i id="prog"></i></nav>
+<main id="out"></main>
+<footer><div class="flex"><button class="primary" id="anon">保存隐去昵称的报告</button></div>
+<p>分享版会替换本人和同队昵称，保留日期与比赛统计。用浏览器打开 HTML 即可离线阅读。</p>
+<div id="files">
+ <div class="fileHead"><strong>收藏这份手记</strong><span>离线生成 · 文件保存在本机</span></div>
+ <p>导出各章重点和当前筛选结果，默认附最近 10 局。PDF 自动分页，PNG 生成长图，过长时分图打包。</p>
+ <div class="fileOptions"><label><input id="hideExport" type="checkbox" checked>隐去队友昵称</label><label><input id="hideSelf" type="checkbox">隐去本人昵称</label><label><input id="allGames" type="checkbox">附全部逐局记录</label></div>
+ <div class="fileActions"><button id="exportPdf">生成 PDF</button><button id="exportPng">生成 PNG</button></div>
+ <div role="status" id="fileStatus"></div>
+</div>
+<p>海斗手记 · 非官方个人复盘工具。战力算法及国服历史查询改编自 <a href="https://github.com/WJZ-P/sona/blob/f820bd0bc17c279da14bedbd57c620f321a1715f/src/lib/hex-mayhem-score.ts">WJZ-P / Sona</a>，2026-12-14 适配本地战绩。中文名称摘自 <a href="https://github.com/czgreat/aramhex/blob/main/lolhex/data/static_bundled.json">AramHex 16.23</a>、<a href="https://github.com/czgreat/aramhex/blob/9fe96f3a887946864bafaa2f9370e2a3d3d8e228/lolhex/data/static_bundled.json">16.21</a> 及 <a href="https://raw.communitydragon.org/16.7/plugins/rcp-be-lol-game-data/global/zh_cn/v1/cherry-augments.json">CommunityDragon 16.7</a>，仅提取名称与稀有度，按 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> 标注数据来源。游戏内容归原权利人所有。</p>
+<p>职业依据<a href="https://game.gtimg.cn/images/lol/act/img/js/heroList/hero_list.js">腾讯 16.24 英雄列表</a>。AP 规则参考 <a href="https://github.com/HongChenGG/hexprism/blob/main/server/core/storyReportBuilder.mjs">HexPrism</a>。</p><details><summary>HexPrism · MIT</summary><pre>@@MIT@@</pre></details><details id="license"><summary>程序许可 · AGPL-3.0</summary><pre>@@LICENSE@@</pre></details></footer>
+<script type="application/json" id="names">@@NAMES@@</script>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>@@APP@@</script></body></html>

@@ -1,0 +1,75 @@
+main,footer{overflow-wrap:anywhere}
+section{padding:clamp(20px,4.2vw,36px)}
+#picker{background:linear-gradient(125deg,var(--paper),var(--hero))}
+#picker h2{font-size:clamp(23px,4vw,31px)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:19px 0}
+.quick button{border-radius:12px;font-size:18px;font-weight:700;padding:10px 2px}
+.quick small{display:block;font-weight:400;font-size:13px}
+.quick [aria-pressed=true] small{color:inherit}
+button:disabled{opacity:.48;cursor:default}
+.lineup{margin:15px 0;font-size:14px}
+.lineup b,.lineup button{max-width:100%;overflow-wrap:anywhere}
+.lineup b{padding-right:8px}
+.lineup em{margin-left:4px}
+#count{margin-left:auto;font-size:13px;color:var(--gold)}
+#ranking summary{font-size:14px}
+#ranking .flex{margin-top:12px}
+#ranking select{border-radius:9px;padding:6px 8px}
+#results{max-height:318px;overflow:auto;margin-bottom:14px}
+#results button{display:flex;align-items:center;gap:10px;justify-content:space-between;text-align:left;width:100%;border-radius:10px;margin:5px 0}
+#results span{min-width:0;overflow-wrap:anywhere}
+#results b{white-space:nowrap;font-size:13px}
+@media(max-width:560px){#results button{display:grid;gap:2px}#ranking select{padding:6px 3px;font-size:12px}}
+#search{width:100%;margin-top:15px;color:var(--fg);background:var(--bg);border:1px solid var(--line);padding:12px;border-radius:10px;font:inherit}
+#search:focus{outline:2px solid var(--a)}
+#candidates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:248px;overflow:auto}
+#candidates button{border-radius:9px;display:flex;justify-content:space-between;align-items:center;text-align:left;gap:6px}
+#candidates button span{min-width:0;overflow-wrap:anywhere}
+#candidates b{white-space:nowrap;color:var(--a);font-size:13px}
+.source{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+.source summary{color:var(--sub);font-size:13px}
+.constellation{position:absolute;width:24%;max-width:186px;top:21px;right:4%;color:var(--a)}
+.cover h1{font-size:clamp(27px,6.4vw,59px);margin:10px 0 13px}
+.intro{width:75%}.crew{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--gold);font-size:14px}.crew span{min-width:0}
+.charts,.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 27px}
+.barline,.pick{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px}
+.barline span,.pick span{min-width:0}.barline b,.pick small{white-space:nowrap}
+.track{height:6px;background:var(--line);border-radius:6px;margin:5px 0 12px}
+.track i{display:block;height:100%;border-radius:inherit;background:var(--b)}
+.chart:nth-child(odd) i{background:var(--a)}
+.chart:nth-child(4) i{background:var(--gold)}
+.leaders{display:grid;grid-template-columns:2.4fr repeat(4,1fr);font-size:15px}
+.leaders>*{padding:10px 0;text-align:center;border-bottom:1px solid var(--line);min-width:0}
+.leaders>:nth-child(5n+1){text-align:left}
+.leaders b{color:var(--sub);font-weight:400}
+.cards{gap:15px;margin-top:22px}
+article{padding:20px;background:var(--hero);border:1px solid var(--line);border-radius:14px}
+article h3{margin:0 0 16px}article h3 em{font-size:13px}
+article p{margin:4px 0;font-size:13px}
+.average{font-size:21px;color:var(--a)}
+h4{border-top:1px solid var(--line);padding-top:13px;margin:14px 0 8px;color:var(--gold);font-size:14px}
+.pick{line-height:2}.pick small{font-size:13px}
+.pairing,.game,.match{border-top:1px solid var(--line);padding:13px 0;font-size:14px}
+.pairing b{display:block;margin-bottom:5px;font-size:16px}
+.game summary{font-size:16px;color:var(--fg)}
+.game summary b{color:var(--a)}.game summary .loss{color:var(--red)}
+.game[open] summary{margin-bottom:14px}.match{padding:8px 0}
+#more{margin-top:12px}
+@media(max-width:650px){
+ .cards,.charts,#candidates{grid-template-columns:minmax(0,1fr)}
+ .quick{gap:6px}.quick button{font-size:16px}
+ .chart h3{margin-top:14px}.leaders{font-size:13px}
+ #count{margin-left:0}.constellation{width:20%;top:16px}
+ .intro{width:100%}.cover h1{width:84%;font-size:clamp(22px,6.7vw,39px)}
+ .cover .over{font-size:10px;letter-spacing:1px}
+ .game summary{font-size:14px}.charts{gap:0}
+}
+@media(max-width:360px){
+ .wrap{gap:3px}#themes{gap:3px}#themes button{padding:5px 7px}
+ section{padding:15px}.leaders{font-size:12px}.game summary{font-size:13px}
+ .over{letter-spacing:1px}.constellation{opacity:.53}
+}
+@media print{
+ #picker,#shareTip,#more{display:none}
+ section{break-inside:auto}article,.game,.pairing,.chart,.leaders,.cover{break-inside:avoid}
+}

@@ -1,0 +1,70 @@
+/* Shared by the paper diary and full statistics. */
+.bridgeBox{--blue:#25476a;--mutedText:#526c84;color:var(--blue);font:14px/1.55 "Microsoft YaHei","PingFang SC",sans-serif;min-width:0}
+#bridgeStats{margin:22px 0 30px;padding:22px;border-radius:21px;background:linear-gradient(140deg,#eef8ff,#f4f8fc 56%,#ffefe4);border:1px solid #e1eaf1}
+#bridgeDiary{width:100%;min-width:0}
+.bridgeBox [hidden]{display:none!important}
+.bridgeFind{display:flex;align-items:center;position:relative;background:white;border:1.5px solid #b2cede;border-radius:15px;box-shadow:0 3px 0 #527d9512}
+.bridgeFind:focus-within{border-color:#3984a6;box-shadow:0 0 0 3px #3783bc20}
+.bridgeFind label{display:flex;margin:0 0 0 14px;cursor:text}
+.bridgeFind svg{width:21px;height:21px;color:#52839d}
+.bridgeFind input{flex:1;width:0;min-width:0;background:none;border:0;outline:none;padding:12px 10px;color:#24476b;font:16px/1.4 "Microsoft YaHei",sans-serif}
+.bridgeFind input::placeholder{color:#718397;font-size:14px}
+.bridgeFind .bxClear{width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:#567087;background:none;border:none;font:24px Round}
+.bridgeMenu{position:absolute;inset:calc(100% + 5px) -1px auto;max-height:min(282px,39vh);overflow:auto;overscroll-behavior:contain;z-index:9;border-radius:15px;box-shadow:0 12px 25px #263e6030;border:1px solid #d1e2ee;background:white}
+.bridgeMenu [role=option]{display:flex;gap:9px;padding:8px 11px;align-items:center;cursor:pointer}
+.bridgeMenu [aria-selected=true]{background:#dceefa}.bridgeMenu [role=option]:hover{background:#e7f3f9}
+.bridgeMenu img,.bridgeName img{width:34px;height:34px;border-radius:50%;box-shadow:0 0 0 2px #fff}
+.bridgeMenu span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;flex:1;min-width:0;font-size:12px;color:var(--mutedText)}
+.bridgeMenu small{font-size:12px;color:var(--mutedText)}
+.bridgePicks{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 13px}
+.bridgePicks button{border:1px solid #c8dfeb;border-radius:24px;background:#ffffffcc;font-size:13px;color:#305976;padding:6px 11px;line-height:1.4}
+.bridgePicks [aria-pressed=true]{color:#fff;background:#2a5578;border-color:#2a5578}
+.bridgeName{display:flex;align-items:center;gap:10px;margin:11px 0}
+.bridgeName strong{font:23px/1.2 Round,Fun,sans-serif;overflow-wrap:anywhere}
+.bridgeName span{margin-left:auto;font-size:13px;color:var(--mutedText);text-align:right}
+.bridgeGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bridgeCard{--tone:#1b7178;--barColor:#50b2af;background:#edfcf7;border:1px solid #c0e3da;border-radius:18px;padding:14px 19px;box-shadow:0 3px #5d7d9814}
+.bridgeCard+.bridgeCard{--tone:#a24a3a;--barColor:#f28a72;background:#fff1ea;border-color:#f1cfbf}
+.bridgeCard strong,.bridgeCard b{display:block;color:var(--tone)}
+.bridgeCard b{font:clamp(29px,3vw,43px)/1.19 Round,Fun,sans-serif;margin:3px 0}
+.bridgeCard i,.bridgeCard u{display:block;height:6px;border-radius:6px;background:#42567613}
+.bridgeCard i{margin:10px 0 1px}.bridgeCard u{background:var(--barColor)}
+.bridgeSelf{margin:13px 0 4px;font-weight:bold}
+.bridgeNote{font-size:12px;color:#526880;line-height:1.6}
+.bridgeEmpty{color:#686078;font-size:14px;background:#fffaf3;padding:14px;border-radius:14px}
+.bridgeLogs details{margin:12px 0 0;border-top:1px dashed #bdd0dd;padding-top:10px}
+.bridgeLogs summary{font-size:14px}
+.bridgeGame{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 0;font-size:13px;border-bottom:1px solid #d0dfed}
+#guests .copy{z-index:2}
+#guests h2{font-size:clamp(34px,min(4vw,6.3vh),58px)}
+@media(min-width:881px) and (max-height:795px){
+ #guests .copy>p{font-size:14px}.bridgeCard{padding:11px 15px}.bridgeCard b{font-size:33px}
+}
+@media(max-width:880px){
+ #guests h2{font-size:clamp(26px,6vw,36px)}
+ #guests .album{order:5;width:min(90%,34svh,380px);margin-top:9px}
+ #guests .copy>p{order:1;font-size:13px}
+ #bridgeDiary{order:2;position:relative;z-index:2}
+ #bridgeStory{order:6;width:100%}
+ #bridgeStory .slip{padding:9px 13px}
+ #bridgeStory .slip>div:first-child{font-size:13px}
+ .bridgeBox{font-size:13px}.bridgeFind input{padding:9px 7px}
+ .bridgeCard{padding:10px 12px;border-radius:13px}
+ .bridgeGrid{gap:8px}.bridgeCard i{margin-top:6px;height:5px}
+ .bridgeCard b{font-size:28px;margin:1px 0}
+ .bridgePicks{margin:8px 0;gap:4px}.bridgePicks button{font-size:12px;padding:5px 8px}
+ .bridgeName{margin:8px 0}.bridgeName strong{font-size:21px}.bridgeName span{font-size:12px}
+ .bridgeSelf{margin:9px 0 3px}
+ #bridgeStats{margin:14px -9px;padding:12px}
+ .bridgeGame{font-size:11px;flex-wrap:wrap}
+}
+@media(max-width:370px){
+ .bridgePicks button{font-size:11px;padding:5px 6px}.bridgeMenu [role=option]{padding:7px;gap:6px}
+ .bridgeFind input::placeholder{font-size:13px}.bridgeCard{padding:9px}.bridgeCard strong{font-size:12px}.bridgeName{gap:6px}
+}
+@media print{.bridgeFind,.bridgePicks{display:none}}
+
+@media(min-width:371px) and (max-width:500px){
+ #guests .album{width:min(84%,30svh)}#guests{gap:8px}
+ #bridgeStory .slip>div+div{margin-top:4px;padding-top:4px}
+}

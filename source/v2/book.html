@@ -1,0 +1,45 @@
+
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol viewBox="0 0 24 24" id="next"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol viewBox="0 0 24 24" id="note"><path d="M9 18V5l12-2v12M9 9l12-2"/><ellipse cx="5.5" cy="18" rx="3.5" ry="3"/><ellipse cx="17.5" cy="15" rx="3.5" ry="3"/></symbol>
+<symbol viewBox="0 0 24 24" id="menu"><path d="M9 6h12M9 12h12M9 18h12M3 6h.1M3 12h.1M3 18h.1"/></symbol>
+<symbol viewBox="0 0 24 24" id="swap"><path d="M4 8a9 9 0 0 1 16-1m0-5v6h-6M20 16a9 9 0 0 1-16 1m0 5v-6h6"/></symbol>
+<symbol viewBox="0 0 24 24" id="download"><path d="M12 3v12l5-5m-5 5-5-5M3 15v5h18v-5"/></symbol>
+<symbol viewBox="0 0 24 24" id="heart"><path fill="currentColor" stroke="none" d="M12 22C10 19 1 14 1 8a6 6 0 0 1 11-3A6 6 0 0 1 23 8c0 6-9 11-11 14"/></symbol>
+<symbol viewBox="0 0 24 24" id="star"><path fill="currentColor" stroke="none" d="M12 0Q14 10 24 12Q14 14 12 24Q10 14 0 12Q10 10 12 0"/></symbol>
+</defs></svg>
+<div class="sky" aria-hidden="true"></div><div class="flakes" aria-hidden="true"></div>
+<div class="book">
+<header><button class="logo" aria-label="返回封面"><img id="fluff" alt="" src="@@fluff@@">海斗手记 <sup>2.0</sup></button>
+<div class="tools"><button data-more="out" class="readStats">完整统计</button>
+<button id="mute" aria-label="音乐开关"><svg><use href="#note"/></svg><i></i><span>音乐</span></button>
+<button id="index" aria-haspopup="dialog"><svg><use href="#menu"/></svg><span>目录</span></button>
+</div></header>
+<main>
+<section id="cover" aria-label="封面">
+<div class="hello">
+<div class="overline"><i></i> <span id="edition"></span> <i></i></div>
+<h1>魄罗<span>日记</span></h1>
+<div class="underline"><svg viewBox="0 0 375 26"><path d="M3 20Q125 -4 369 13Q190 8 246 23Q167 10 3 20" fill="#ffb34c"/></svg></div>
+<h2></h2><p class="date"></p><div id="groupTools"></div>
+<button class="primary" id="start">开始翻阅 <svg><use href="#next"/></svg></button>
+<p id="hint">轻触播放音乐 · 手动翻页</p>
+</div>
+<div class="coverArt" aria-hidden="true">
+<div class="bubble">喂，饼干带了吗？<svg><use href="#heart"/></svg></div>
+<div class="drift"></div><img class="bigPoro" alt="">
+<svg class="shine s1"><use href="#star"/></svg><svg class="shine s2"><use href="#star"/></svg><svg class="shine s3"><use href="#star"/></svg>
+<svg class="cookie" viewBox="0 0 120 100"><g stroke="#7f504a" stroke-width="4" stroke-linejoin="round"><path fill="#d98a4b" d="M15 47C10 115 115 105 107 46L19 33Z"/><path fill="#ffca73" d="M26 22Q42 7 61 12Q54 30 75 27Q71 44 99 32Q120 54 93 72Q55 95 20 67Q6 51 26 22Z"/></g><path fill="none" stroke="#fff4b9" stroke-width="6" stroke-linecap="round" d="M49 20Q32 21 25 41"/><path fill="#915044" d="M49 32l11 8-11 10-7-9Zm-15 21 8 2-2 10-10-4Zm46-4 14 5-10 12-9-7ZM58 69l5-9 5 10Z"/></svg></div>
+</section>
+</main>
+<footer><button id="prev" class="turn"><svg><use href="#next"/></svg>上一页</button><div id="route" aria-label="手动翻页"></div><button id="forward" class="turn">下一页<svg><use href="#next"/></svg></button></footer>
+</div>
+<dialog id="drawer" aria-label="章节与音乐"><div class="row"><h3>翻到哪一页？</h3><button id="close" aria-label="关闭目录">×</button></div>
+<h4>背景音乐</h4><div class="tracks"><button data-track="0">雪地散步<br>轻柔原创</button><button data-track="1">Pixel Poro Music</button><button data-track="2">Howling Abyss Early 0</button></div>
+<label for="volume">音量 <input type="range" id="volume" min="0" max="100" value="35"></label>
+<nav></nav><p>左右滑动、点翻页按钮或按方向键翻页。时间按北京时间。原画从精选皮肤中随机展示，与当局使用的皮肤无关。</p>
+<details><summary>素材来源与字体许可</summary>
+<p>个人非商业工具。雪地散步为本手记创作。插图、页面设计与文字为本手记制作。英雄皮肤及头像取自 <a href="https://developer.riotgames.com/docs/lol#data-dragon">Riot Data Dragon</a>，强化图标来自 <a href="https://raw.communitydragon.org/">CommunityDragon</a>。游戏原画、图标、配乐归 Riot Games 及相关权利人所有。曲目来源为 <a href="https://wiki.leagueoflegends.com/en-us/File:Pixel_Poro_Music.ogg">Pixel Poro Music</a> 与 <a href="https://wiki.leagueoflegends.com/en-us/File:Howling_Abyss_Early_0.ogg">Howling Abyss Early 0</a>。名称参考 <a href="https://github.com/czgreat/aramhex">AramHex</a>（CC BY-NC 4.0）。</p>
+<p>魄罗日记 is not endorsed by Riot Games and does not reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+<pre>@@ofl@@</pre></details></dialog>
+<div id="status" role="status"></div><audio id="audio" loop preload="none"></audio>
