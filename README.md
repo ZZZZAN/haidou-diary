@@ -6,6 +6,11 @@
 > 本仓库由 [ZZZZAN](https://github.com/ZZZZAN) 经作者授权代为上传和维护。  
 > Windows 便携版和示例报告可在 [Releases](https://github.com/ZZZZAN/haidou-diary/releases) 下载。
 
+> **上传者提醒（不改变原许可）**  
+> 程序代码：GNU AGPL v3，允许商业使用，但需遵守 AGPL 的源码提供与继续开源要求。  
+> 游戏素材和第三方数据：各自保留原许可，部分仅限非商业用途。  
+> 本提醒由代为上传者 ZZZZAN 补充，不替代原许可证文本及各第三方使用条款。
+
 **Windows 10 / 11 x64** · **中文界面** · **本机保存** · **HTML、PDF、PNG**
 
 ## 第一次使用
